@@ -1,5 +1,7 @@
 # Dead by Daylight Survivor for Archipelago
 
+<p align="center"><img src="assets/ui/app.png" width="128" height="128" alt="Dead by Daylight Survivor logo"></p>
+
 Unofficial community playtest (10.3.2 Alpha) for **Dead by Daylight** survivors. The Windows Quest Manager tracks match results manually, submits checks to Archipelago, and shows the perks, item tiers and equipment slots your slot has unlocked.
 
 ## Join a playtest
