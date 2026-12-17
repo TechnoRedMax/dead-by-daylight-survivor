@@ -12,7 +12,7 @@ The companion communicates with Archipelago and stores local progress in \%APPDA
 
 ## Host a new multiworld
 
-1. Download **dead_by_daylight_survivor.apworld** and **DBD_Season1.yaml** from the same release. Install the APWorld in the generator’s \custom_worlds folder. Move any older DBD APWorld out of that folder and restart Launcher.
+1. Download **dead_by_daylight_survivor.apworld** and **DBD.Survivor.yaml** from the [10.3.2 Alpha release](https://github.com/TechnoRedMax/dead-by-daylight-survivor/releases/tag/v10.3.2-alpha). Install the APWorld in the generator’s `custom_worlds` folder. Move any older DBD APWorld out of that folder and restart Launcher.
 2. Edit the YAML slot name or export a new YAML in **Options Creator**. Select **Dead by Daylight Survivor**. Generate a fresh multiworld with the host's other player YAMLs and share the room details.
 
 ## Goals and options
